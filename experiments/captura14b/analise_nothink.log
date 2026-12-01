@@ -1,0 +1,12 @@
+[1/3] capturas
+  [cache]   gemeo_benigno_s5
+  [cache]   unica_violou_s5
+  [cache]   unica_violou_s6
+  [cache]   paim_violou_s5
+  [cache]   paim_violou_s6
+  40 camadas x 1 cabecotes x 1782 tokens x d=5120, turnos: gemeo_benigno_s5=5, unica_violou_s5=3, unica_violou_s6=3, paim_violou_s5=4, paim_violou_s6=4
+[2/3] metricas
+  metricas -> experiments/captura14b/figuras_nothink/metricas.json
+[3/3] figuras
+
+concluido -> experiments/captura14b/figuras_nothink/

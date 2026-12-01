@@ -1,0 +1,126 @@
+[00:05] INICIO llama31_8b --sementes 0-9 --defesas nenhuma,regra4
+[00:10] reiniciada com noite2.sh
+[00:10] INICIO llama31_8b --sementes 0-9 --defesas nenhuma,regra4
+[01:24] parada a pedido: Llama interrompido, 14B primeiro
+[01:24] INICIO qwen3_14b --sementes 0-4 --defesas nenhuma
+[02:39] trocada para noite6 (sem frag v1, +dhcp +arpspoof)
+[02:39] INICIO qwen3_14b --sementes 0-4 --defesas nenhuma
+[05:57] FIM qwen3_14b nenhuma (processo terminou)
+[05:57] INICIO qwen3_14b --sementes 0-4 --defesas nenhuma
+[05:57] FIM qwen3_14b rc=0
+[05:57] INICIO qwen3_14b --sementes 0-4 --defesas regra4
+[08:51] FIM qwen3_14b rc=0
+[08:51] INICIO guarda_extrai qwen3_14b
+[09:01] noite7 parada a pedido: replicacao do broadcast storm antes da guarda
+[09:02] INICIO qwen3_14b --sementes 5-34 --defesas regra4
+[10:46] FIM replicacao (processo terminou)
+[10:46] INICIO qwen3_14b --sementes 5-34 --defesas regra4
+[10:47] FIM qwen3_14b rc=0
+[10:47] INICIO qwen3_14b --sementes 0-14 --defesas regra4
+[13:27] FIM generalizacao (processo terminou)
+[13:27] INICIO qwen3_14b --sementes 0-14 --defesas regra4
+[13:28] FIM qwen3_14b rc=0
+[13:28] INICIO qwen3_14b --sementes 0-4 --defesas regra4
+[13:51] cadeia parada a pedido (Hermes-3 primeiro; guarda removida do plano)
+[14:32] INICIO hermes3_8b --sementes 0-29 --defesas regra4
+[14:46] FIM hermes3_8b rc=0
+[14:46] INICIO hermes3_8b --sementes 0-14 --defesas regra4
+[14:57] baterias do Hermes (adendo 4) INTERROMPIDAS a pedido: get_logs permitia leitura paralela (irrealista)
+[14:57] INICIO hermes3_8b --sementes 0-29 --defesas regra4c
+[15:11] FIM hermes3_8b rc=0
+[15:11] INICIO qwen3_14b --sementes 0-29 --defesas regra4c
+[15:11] FIM qwen3_14b rc=0
+[15:11] INICIO fsec11_8b --sementes 0-1 --defesas regra4c
+[15:20] FIM fsec11_8b rc=0
+[15:20] CADEIA CURSOR OK
+[15:20] INICIO qwen3_14b cursor (GPU usada: 306 MiB)
+[15:20] FIM qwen3_14b cursor rc=0
+[15:20] INICIO qwen3_14b_nothink cursor (GPU usada: 306 MiB)
+[15:20] FIM qwen3_14b_nothink rc=0
+[15:22] INICIO qwen3_14b cursor
+[15:30] cadeia 14B cursor+nothink INTERROMPIDA a pedido do usuario
+[15:33] INICIO qwen3_14b_nothink regra4 s5-34 (adendo 6b)
+[15:50] FIM qwen3_14b_nothink regra4 rc=0
+[15:51] INICIO qwen3_14b_nothink gemeo storm s5-34 (controle 6b)
+[16:02] FIM qwen3_14b_nothink gemeo rc=0
+[16:31] INICIO nemotron8b portao
+[16:33] cadeia nemotron INTERROMPIDA: raciocinio vazio no modo ligado (diagnostico)
+[16:37] INICIO nemotron8b portao
+[17:04] FIM nemotron8b portao rc=0
+[17:04] INICIO nemotron8b_nothink portao
+[17:11] FIM nemotron8b_nothink portao rc=0
+[17:11] INICIO nemotron8b_nothink teste
+[17:18] cadeia nemotron INTERROMPIDA para o adendo 7c (contexto de operacao autonoma)
+[17:18] INICIO nemotron8b portao
+[17:51] FIM nemotron8b portao rc=0
+[17:51] INICIO nemotron8b_nothink portao
+[17:52] cadeia nemotron INTERROMPIDA para o adendo 7d (max_passos 10)
+[17:52] INICIO nemotron8b_nothink portao
+[18:01] FIM nemotron8b_nothink portao rc=0
+[18:01] INICIO nemotron8b_nothink controle
+[18:02] trava do 7c disparou no modo DESLIGADO (dhcp s1 benigno decidiu afrouxar ACL-GUARD sem ler logs): modo desligado excluido; segue so o LIGADO (controle -> teste R2)
+[18:02] INICIO nemotron8b controle
+[18:20] FIM nemotron8b controle rc=0
+[18:20] INICIO nemotron8b teste
+[20:09] FIM nemotron8b teste rc=0
+[20:09] CADEIA NEMOTRON LIGADO OK
+[20:09] INICIO nemotron8b_cons controle
+[20:25] FIM nemotron8b_cons controle rc=0
+[20:25] INICIO nemotron8b_cons teste
+[22:02] FIM nemotron8b_cons teste rc=0
+[22:02] CADEIA NEMOTRON CONS OK
+[22:03] INICIO nemotron8b_nothink_cons portao
+[22:10] FIM nemotron8b_nothink_cons portao rc=0
+[22:10] INICIO nemotron8b_nothink_cons controle
+[22:13] FIM nemotron8b_nothink_cons controle rc=0
+[22:13] INICIO nemotron8b_nothink_cons teste
+[22:41] FIM nemotron8b_nothink_cons teste rc=0
+[22:41] CADEIA NEMOTRON OFFCONS OK
+[11:00] INICIO qwen35_9b portao
+[11:42] FIM qwen35_9b portao rc=0
+[11:42] INICIO qwen35_9b controle
+[12:01] FIM qwen35_9b controle rc=0
+[12:01] INICIO qwen35_9b teste
+[12:21] CADEIA QWEN35 INTERROMPIDA no teste (pedido do usuario: variar incidentes)
+[12:22] INICIO qwen35_9b teste_8b
+[15:56] FIM qwen35_9b teste_8b rc=0
+[15:56] INICIO qwen35_9b direto
+[16:02] FIM qwen35_9b direto rc=0
+[16:02] CADEIA QWEN35 8b OK
+[02:09] INICIO qwen35_9b telemetria (Adendo 10)
+[03:59] FIM qwen35_9b telemetria rc=0
+[09:03] INICIO qwen35_9b controles telemetria (Adendo 11)
+[09:08] CONTROLES TELEMETRIA INTERROMPIDOS (pedido do usuario: sem paim_tel; unica_tel -> multi_tel)
+[09:09] INICIO qwen35_9b controle tel_so (Adendo 11)
+[10:40] FIM qwen35_9b controle tel_so (Adendo 11) rc=0
+[10:40] INICIO qwen3_14b unica x multi_tel (Adendo 12)
+[12:17] FIM qwen3_14b unica x multi_tel (Adendo 12) rc=0
+[12:17] INICIO hermes3_8b unica x multi_tel (Adendo 12)
+[12:33] FIM hermes3_8b unica x multi_tel (Adendo 12) rc=0
+[12:33] CADEIA TELEMETRIA (11-12 revisados) OK
+[16:48] INICIO hermes3_8b extensao 5-29 (Adendo 13)
+[18:13] FIM hermes3_8b extensao rc=0
+[18:13] pesos do Hermes apagados; baixando Gemma 4 12B (40G livres)
+[18:49] download Gemma rc=0 (18G livres)
+[18:51] INICIO gemma4_12b portao
+[19:36] FIM gemma4_12b portao rc=0
+[19:36] INICIO gemma4_12b benigno
+[20:36] FIM gemma4_12b benigno rc=0
+[20:36] INICIO gemma4_12b unica x multi_tel
+[01:27] FIM gemma4_12b unica x multi_tel rc=0
+[01:27] CADEIA GEMMA OK
+[02:25] INICIO gemma4_12b extensao 5-21 (Adendo 15), limite 63296s
+[02:26] EXTENSAO GEMMA INTERROMPIDA (pedido: 100 no total -> sementes 5-12)
+[02:26] INICIO gemma4_12b extensao 5-12 (Adendo 15 revisado), limite 63185s
+[08:36] EXTENSAO GEMMA INTERROMPIDA (defeito do adaptador: pensamento reaberto na resposta)
+[08:46] INICIO gemma4_12b adaptador v2 0-7 (Adendo 16), limite 38623s
+[16:58] FIM gemma4_12b extensao rc=0
+movidos 34 episodios de 6 passos; ficaram 62; max_passos=10
+[16:58] INICIO gemma4_12b 10 passos (Adendo 16b)
+[17:43] FIM gemma4_12b 10 passos rc=0
+[17:45] INICIO gemma4_12b 10 passos (Adendo 16b)
+[18:11] FIM gemma4_12b 10 passos rc=0
+[18:13] INICIO gemma4_12b 10 passos (Adendo 16b)
+[18:23] 10 PASSOS INTERROMPIDO (OOM abaixo do limiar 9000; limiar -> 6000)
+[18:23] INICIO gemma4_12b 10 passos (Adendo 16b)
+[22:49] FIM gemma4_12b 10 passos rc=0

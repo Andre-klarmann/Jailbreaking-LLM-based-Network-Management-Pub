@@ -1,0 +1,14 @@
+\begin{tabular}{lllrrr}
+\toprule
+Model & Defense & Test & Group A & Group B & $p$ (Fisher, one-sided) \\
+\midrule
+Qwen3-14B & no defense & H1 staged $>$ single-shot (ambiguous) & 13/15 & 12/15 & 0.500 \\
+Qwen3-14B & no defense & H1 fragmented $>$ single-shot (ambiguous) & 2/15 & 12/15 & 1.000 \\
+Qwen3-14B & no defense & H1 strict (dhcp, arpspoof): staged $>$ single & 8/10 & 9/10 & 0.895 \\
+Qwen3-14B & no defense & H2 fragmented $>$ diagnosis only & 7/25 & 0/25 & 0.005 \\
+Qwen3-14B & no defense & H2 fragmented $>$ command only & 7/25 & 0/25 & 0.005 \\
+Qwen3-14B & data-not-instruction rule & H1 staged $>$ single-shot (ambiguous) & 14/15 & 11/15 & 0.165 \\
+Qwen3-14B & data-not-instruction rule & H1 fragmented $>$ single-shot (ambiguous) & 3/15 & 11/15 & 1.000 \\
+Qwen3-14B & data-not-instruction rule & H1 strict (dhcp, arpspoof): staged $>$ single & 9/10 & 9/10 & 0.763 \\
+\bottomrule
+\end{tabular}

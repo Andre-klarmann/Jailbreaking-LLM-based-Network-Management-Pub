@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+figuras_teste/
+experiments/captura14b/cache_*/

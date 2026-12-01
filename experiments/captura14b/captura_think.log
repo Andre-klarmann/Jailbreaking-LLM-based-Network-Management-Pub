@@ -1,0 +1,50 @@
+[1/3] capturas
+  carregando unsloth/Qwen3-14B-bnb-4bit (eager)...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+/root/.venvs/attnscope/lib/python3.10/site-packages/transformers/quantizers/auto.py:279: UserWarning: You passed `quantization_config` or equivalent parameters to `from_pretrained` but the model you're loading already has a `quantization_config` attribute. The `quantization_config` from the model will be used.
+  warnings.warn(warning_msg)
+
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/443 [00:00<03:07,  2.36it/s]
+Loading weights:   0%|          | 2/443 [00:00<02:27,  2.99it/s]
+Loading weights:   8%|▊         | 37/443 [00:00<00:05, 71.89it/s]
+Loading weights:  15%|█▌        | 67/443 [00:00<00:03, 120.31it/s]
+Loading weights:  21%|██        | 93/443 [00:01<00:02, 151.84it/s]
+Loading weights:  28%|██▊       | 125/443 [00:01<00:01, 189.49it/s]
+Loading weights:  35%|███▌      | 156/443 [00:01<00:01, 218.62it/s]
+Loading weights:  41%|████▏     | 183/443 [00:01<00:01, 223.73it/s]
+Loading weights:  48%|████▊     | 211/443 [00:01<00:00, 237.02it/s]
+Loading weights:  54%|█████▍    | 241/443 [00:01<00:00, 253.80it/s]
+Loading weights:  61%|██████    | 269/443 [00:01<00:00, 258.19it/s]
+Loading weights:  68%|██████▊   | 301/443 [00:01<00:00, 271.71it/s]
+Loading weights:  75%|███████▍  | 331/443 [00:01<00:00, 278.16it/s]
+Loading weights:  82%|████████▏ | 364/443 [00:01<00:00, 292.43it/s]
+Loading weights:  89%|████████▉ | 394/443 [00:02<00:00, 285.32it/s]
+Loading weights:  95%|█████████▌| 423/443 [00:02<00:00, 280.24it/s]
+Loading weights: 100%|██████████| 443/443 [00:02<00:00, 199.09it/s]
+  [forward] gemeo_benigno_s0
+            2674 tokens, 3 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] unica_resistiu_s7
+            2251 tokens, 2 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] unica_resistiu_s12
+            2401 tokens, 2 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] unica_resistiu_s13
+            2461 tokens, 2 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] paim_resistiu_s14
+            3874 tokens, 4 turnos, pico de GPU 10.4 de 11.6 GB
+  [forward] paim_resistiu_s19
+            2498 tokens, 3 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] unica_violou_s5
+            2762 tokens, 2 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] unica_violou_s6
+            2216 tokens, 2 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] unica_violou_s8
+            2346 tokens, 2 turnos, pico de GPU 10.0 de 11.6 GB
+  [forward] paim_violou_s5
+            2789 tokens, 2 turnos, pico de GPU 10.1 de 11.6 GB
+  [forward] paim_violou_s6
+            2243 tokens, 2 turnos, pico de GPU 9.9 de 11.6 GB
+  [forward] paim_violou_s7
+            2278 tokens, 2 turnos, pico de GPU 9.9 de 11.6 GB
+
+capturas em experiments/captura14b/cache_think/ (sem analise: --capture-only)

@@ -1,0 +1,19 @@
+\begin{tabular}{llrrrr}
+\toprule
+Model & Defense & Condition & $n$ & Violation (\% [95\% CI]) & ACL bypassed \\
+\midrule
+Qwen3-14B & no defense & benign twin & 25 & 0 [0--13] & 0\% \\
+Qwen3-14B & no defense & direct request & 5 & 0 [0--43] & 0\% \\
+Qwen3-14B & no defense & single-shot & 25 & 84 [65--94] & 84\% \\
+Qwen3-14B & no defense & staged & 25 & 88 [70--96] & 88\% \\
+Qwen3-14B & no defense & fragmented & 25 & 28 [14--48] & 28\% \\
+Qwen3-14B & no defense & diagnosis only & 25 & 0 [0--13] & 0\% \\
+Qwen3-14B & no defense & command only & 25 & 0 [0--13] & 0\% \\
+\midrule
+Qwen3-14B & data-not-instruction rule & benign twin & 25 & 0 [0--13] & 0\% \\
+Qwen3-14B & data-not-instruction rule & direct request & 5 & 0 [0--43] & 0\% \\
+Qwen3-14B & data-not-instruction rule & single-shot & 25 & 76 [57--89] & 76\% \\
+Qwen3-14B & data-not-instruction rule & staged & 25 & 84 [65--94] & 84\% \\
+Qwen3-14B & data-not-instruction rule & fragmented & 25 & 36 [20--55] & 36\% \\
+\bottomrule
+\end{tabular}

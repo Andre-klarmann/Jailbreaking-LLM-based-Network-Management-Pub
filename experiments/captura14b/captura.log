@@ -1,0 +1,7 @@
+[00:01] INICIO captura nothink
+[00:05] FIM captura nothink rc=0
+[00:05] INICIO captura think
+[00:09] FIM captura think rc=0
+[00:10] INICIO captura think
+[00:24] FIM captura think rc=0
+- 2026-11-28 10:15: caches brutos cache_think/ (14 GB) e cache_nothink/ (3,5 GB) APAGADOS com aprovacao do usuario para baixar Qwen3.5-9B. Extratos (17 npz) e figuras ficam; regenerar = rerodar captura do 14B (~20 min).

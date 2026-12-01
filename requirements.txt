@@ -1,0 +1,13 @@
+# versions used in the experiments (Python 3.10); install torch first:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+# Mininet 2.3.0 and Open vSwitch 2.17 come from apt (see README)
+transformers==5.20.2
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface_hub==2.5.0
+safetensors==0.8.0
+tokenizers==0.23.3
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.9
+psutil==7.2.2          # only for check_env.py

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attnscope"
+version = "0.5.0"
+description = "Instrumentacao e visualizacao de atencao e hidden states em LLMs para estudo white-box de jailbreaks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+# captura (forward pass): so necessario onde o modelo roda
+capture = [
+    "torch>=2.1",
+    "transformers>=4.51",
+    "accelerate>=0.26",
+]
+# quantizacao 4-bit: exige GPU CUDA
+quant = ["bitsandbytes>=0.43"]
+# tudo
+all = ["attnscope[capture,quant]"]
+
+[project.scripts]
+attnscope = "attnscope.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["attnscope*"]
